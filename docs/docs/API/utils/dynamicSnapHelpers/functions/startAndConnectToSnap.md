@@ -29,4 +29,4 @@ The Snap instance if connected successfully.
 
 ## Defined in
 
-[utils/dynamicSnapHelpers.ts:154](https://github.com/asifqatar/Snapper/blob/a0ea58854fb882d38206c918c110fafce1ff41e9/utils/dynamicSnapHelpers.ts#L154)
+[utils/dynamicSnapHelpers.ts:154](https://github.com/asifqatar/Snapper/blob/57beaaa3248139882519ed5058affb0e1e6d4c31/utils/dynamicSnapHelpers.ts#L154)
