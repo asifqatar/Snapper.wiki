@@ -29,4 +29,4 @@ The main directory where lock files will be deleted.
 
 ## Defined in
 
-[utils/fileUtils.ts:182](https://github.com/asifqatar/Snapper/blob/57beaaa3248139882519ed5058affb0e1e6d4c31/utils/fileUtils.ts#L182)
+[utils/fileUtils.ts:182](https://github.com/asifqatar/Snapper/blob/3ee95fb40fb79829e7c86f6df370c89a82f0b95c/utils/fileUtils.ts#L182)
