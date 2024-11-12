@@ -23,4 +23,4 @@ and its contents are automatically removed when the process exits.
 
 ## Defined in
 
-[utils/fileUtils.ts:18](https://github.com/asifqatar/Snapper/blob/e23c3bf1da78de57026093c94d471301b24378fe/utils/fileUtils.ts#L18)
+[utils/fileUtils.ts:18](https://github.com/asifqatar/Snapper/blob/dc89588e72e773a4497331947ebb33c3b115be43/utils/fileUtils.ts#L18)
