@@ -33,4 +33,4 @@ The file extension.
 
 ## Defined in
 
-[utils/fileUtils.ts:93](https://github.com/asifqatar/Snapper/blob/3ee95fb40fb79829e7c86f6df370c89a82f0b95c/utils/fileUtils.ts#L93)
+[utils/fileUtils.ts:93](https://github.com/asifqatar/Snapper/blob/e23c3bf1da78de57026093c94d471301b24378fe/utils/fileUtils.ts#L93)

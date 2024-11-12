@@ -60,4 +60,4 @@ The type of the finding.
 
 ## Defined in
 
-[types/index.d.ts:16](https://github.com/asifqatar/Snapper/blob/3ee95fb40fb79829e7c86f6df370c89a82f0b95c/types/index.d.ts#L16)
+[types/index.d.ts:16](https://github.com/asifqatar/Snapper/blob/e23c3bf1da78de57026093c94d471301b24378fe/types/index.d.ts#L16)

@@ -28,4 +28,4 @@ The path to the temporary directory.
 
 ## Defined in
 
-[utils/dynamicSnapHelpers.ts:47](https://github.com/asifqatar/Snapper/blob/3ee95fb40fb79829e7c86f6df370c89a82f0b95c/utils/dynamicSnapHelpers.ts#L47)
+[utils/dynamicSnapHelpers.ts:47](https://github.com/asifqatar/Snapper/blob/e23c3bf1da78de57026093c94d471301b24378fe/utils/dynamicSnapHelpers.ts#L47)
