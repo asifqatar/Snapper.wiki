@@ -24,4 +24,4 @@ The path to the log file.
 
 ## Defined in
 
-[utils/logger.ts:50](https://github.com/asifqatar/Snapper/blob/dc89588e72e773a4497331947ebb33c3b115be43/utils/logger.ts#L50)
+[utils/logger.ts:50](https://github.com/asifqatar/Snapper/blob/4f68fe63b0f4df3afc3fcdb923e5cec742494c02/utils/logger.ts#L50)

@@ -21,7 +21,7 @@ its users.
 
 #### Defined in
 
-[structures/index.ts:30](https://github.com/asifqatar/Snapper/blob/dc89588e72e773a4497331947ebb33c3b115be43/structures/index.ts#L30)
+[structures/index.ts:30](https://github.com/asifqatar/Snapper/blob/4f68fe63b0f4df3afc3fcdb923e5cec742494c02/structures/index.ts#L30)
 
 ***
 
@@ -31,7 +31,7 @@ its users.
 
 #### Defined in
 
-[structures/index.ts:29](https://github.com/asifqatar/Snapper/blob/dc89588e72e773a4497331947ebb33c3b115be43/structures/index.ts#L29)
+[structures/index.ts:29](https://github.com/asifqatar/Snapper/blob/4f68fe63b0f4df3afc3fcdb923e5cec742494c02/structures/index.ts#L29)
 
 ***
 
@@ -41,7 +41,7 @@ its users.
 
 #### Defined in
 
-[structures/index.ts:26](https://github.com/asifqatar/Snapper/blob/dc89588e72e773a4497331947ebb33c3b115be43/structures/index.ts#L26)
+[structures/index.ts:26](https://github.com/asifqatar/Snapper/blob/4f68fe63b0f4df3afc3fcdb923e5cec742494c02/structures/index.ts#L26)
 
 ***
 
@@ -51,7 +51,7 @@ its users.
 
 #### Defined in
 
-[structures/index.ts:27](https://github.com/asifqatar/Snapper/blob/dc89588e72e773a4497331947ebb33c3b115be43/structures/index.ts#L27)
+[structures/index.ts:27](https://github.com/asifqatar/Snapper/blob/4f68fe63b0f4df3afc3fcdb923e5cec742494c02/structures/index.ts#L27)
 
 ***
 
@@ -61,4 +61,4 @@ its users.
 
 #### Defined in
 
-[structures/index.ts:28](https://github.com/asifqatar/Snapper/blob/dc89588e72e773a4497331947ebb33c3b115be43/structures/index.ts#L28)
+[structures/index.ts:28](https://github.com/asifqatar/Snapper/blob/4f68fe63b0f4df3afc3fcdb923e5cec742494c02/structures/index.ts#L28)
