@@ -1,8 +1,6 @@
-[**Snapper Project**](../../../README.md) • **Docs**
+**Snapper Project** • **Docs**
 
 ***
-
-[Snapper Project](../../../README.md) / [utils/fileUtils](../README.md) / detectPackageManager
 
 # Function: detectPackageManager()
 
@@ -32,4 +30,4 @@ Will throw an error if no package.json is found in the working directory.
 
 ## Defined in
 
-[utils/fileUtils.ts:142](https://github.com/asifqatar/Snapper/blob/4f68fe63b0f4df3afc3fcdb923e5cec742494c02/utils/fileUtils.ts#L142)
+[utils/fileUtils.ts:142](https://github.com/asifqatar/Snapper/blob/c55f03937dabd84a6d52df96347c4326fcb01109/utils/fileUtils.ts#L142)

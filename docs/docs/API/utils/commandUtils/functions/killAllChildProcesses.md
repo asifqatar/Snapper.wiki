@@ -1,8 +1,6 @@
-[**Snapper Project**](../../../README.md) • **Docs**
+**Snapper Project** • **Docs**
 
 ***
-
-[Snapper Project](../../../README.md) / [utils/commandUtils](../README.md) / killAllChildProcesses
 
 # Function: killAllChildProcesses()
 
@@ -21,4 +19,4 @@ If any errors occur during the termination process, they are logged.
 
 ## Defined in
 
-[utils/commandUtils.ts:100](https://github.com/asifqatar/Snapper/blob/4f68fe63b0f4df3afc3fcdb923e5cec742494c02/utils/commandUtils.ts#L100)
+[utils/commandUtils.ts:100](https://github.com/asifqatar/Snapper/blob/c55f03937dabd84a6d52df96347c4326fcb01109/utils/commandUtils.ts#L100)

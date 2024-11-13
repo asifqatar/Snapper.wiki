@@ -1,8 +1,6 @@
-[**Snapper Project**](../../README.md) • **Docs**
+**Snapper Project** • **Docs**
 
 ***
-
-[Snapper Project](../../README.md) / [processor](../README.md) / processFiles
 
 # Function: processFiles()
 
@@ -28,4 +26,4 @@ The list of detectors to run. If not provided, all detectors will be applied.
 
 ## Defined in
 
-[processor.ts:48](https://github.com/asifqatar/Snapper/blob/4f68fe63b0f4df3afc3fcdb923e5cec742494c02/processor.ts#L48)
+[processor.ts:48](https://github.com/asifqatar/Snapper/blob/c55f03937dabd84a6d52df96347c4326fcb01109/processor.ts#L48)

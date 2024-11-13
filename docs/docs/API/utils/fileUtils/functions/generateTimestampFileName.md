@@ -1,8 +1,6 @@
-[**Snapper Project**](../../../README.md) • **Docs**
+**Snapper Project** • **Docs**
 
 ***
-
-[Snapper Project](../../../README.md) / [utils/fileUtils](../README.md) / generateTimestampFileName
 
 # Function: generateTimestampFileName()
 
@@ -33,4 +31,4 @@ The file extension.
 
 ## Defined in
 
-[utils/fileUtils.ts:93](https://github.com/asifqatar/Snapper/blob/4f68fe63b0f4df3afc3fcdb923e5cec742494c02/utils/fileUtils.ts#L93)
+[utils/fileUtils.ts:93](https://github.com/asifqatar/Snapper/blob/c55f03937dabd84a6d52df96347c4326fcb01109/utils/fileUtils.ts#L93)

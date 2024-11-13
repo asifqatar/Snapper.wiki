@@ -1,8 +1,6 @@
-[**Snapper Project**](../../../README.md) • **Docs**
+**Snapper Project** • **Docs**
 
 ***
-
-[Snapper Project](../../../README.md) / [utils/config](../README.md) / configureYargs
 
 # Function: configureYargs()
 
@@ -30,4 +28,4 @@ if the provided arguments are invalid, and then exits the process.
 
 ## Defined in
 
-[utils/config.ts:31](https://github.com/asifqatar/Snapper/blob/4f68fe63b0f4df3afc3fcdb923e5cec742494c02/utils/config.ts#L31)
+[utils/config.ts:31](https://github.com/asifqatar/Snapper/blob/c55f03937dabd84a6d52df96347c4326fcb01109/utils/config.ts#L31)

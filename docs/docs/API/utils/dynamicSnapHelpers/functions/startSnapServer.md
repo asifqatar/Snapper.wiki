@@ -1,8 +1,6 @@
-[**Snapper Project**](../../../README.md) • **Docs**
+**Snapper Project** • **Docs**
 
 ***
-
-[Snapper Project](../../../README.md) / [utils/dynamicSnapHelpers](../README.md) / startSnapServer
 
 # Function: startSnapServer()
 
@@ -30,4 +28,4 @@ The port number to use for the Snap server.
 
 ## Defined in
 
-[utils/dynamicSnapHelpers.ts:63](https://github.com/asifqatar/Snapper/blob/4f68fe63b0f4df3afc3fcdb923e5cec742494c02/utils/dynamicSnapHelpers.ts#L63)
+[utils/dynamicSnapHelpers.ts:63](https://github.com/asifqatar/Snapper/blob/c55f03937dabd84a6d52df96347c4326fcb01109/utils/dynamicSnapHelpers.ts#L63)

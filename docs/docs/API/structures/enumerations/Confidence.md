@@ -1,8 +1,6 @@
-[**Snapper Project**](../../README.md) • **Docs**
+**Snapper Project** • **Docs**
 
 ***
-
-[Snapper Project](../../README.md) / [structures](../README.md) / Confidence
 
 # Enumeration: Confidence
 
@@ -21,7 +19,7 @@ represents a real issue.
 
 #### Defined in
 
-[structures/index.ts:44](https://github.com/asifqatar/Snapper/blob/4f68fe63b0f4df3afc3fcdb923e5cec742494c02/structures/index.ts#L44)
+[structures/index.ts:44](https://github.com/asifqatar/Snapper/blob/c55f03937dabd84a6d52df96347c4326fcb01109/structures/index.ts#L44)
 
 ***
 
@@ -31,7 +29,7 @@ represents a real issue.
 
 #### Defined in
 
-[structures/index.ts:42](https://github.com/asifqatar/Snapper/blob/4f68fe63b0f4df3afc3fcdb923e5cec742494c02/structures/index.ts#L42)
+[structures/index.ts:42](https://github.com/asifqatar/Snapper/blob/c55f03937dabd84a6d52df96347c4326fcb01109/structures/index.ts#L42)
 
 ***
 
@@ -41,4 +39,4 @@ represents a real issue.
 
 #### Defined in
 
-[structures/index.ts:43](https://github.com/asifqatar/Snapper/blob/4f68fe63b0f4df3afc3fcdb923e5cec742494c02/structures/index.ts#L43)
+[structures/index.ts:43](https://github.com/asifqatar/Snapper/blob/c55f03937dabd84a6d52df96347c4326fcb01109/structures/index.ts#L43)
