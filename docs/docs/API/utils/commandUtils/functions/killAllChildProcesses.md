@@ -1,5 +1,3 @@
-**Snapper Project** • **Docs**
-
 ***
 
 # Function: killAllChildProcesses()
@@ -19,4 +17,4 @@ If any errors occur during the termination process, they are logged.
 
 ## Defined in
 
-[utils/commandUtils.ts:100](https://github.com/asifqatar/Snapper/blob/c55f03937dabd84a6d52df96347c4326fcb01109/utils/commandUtils.ts#L100)
+[utils/commandUtils.ts:100](https://github.com/asifqatar/Snapper/blob/1e8abb89c594bb0a46e5b1a95ff11dbd1aeb25ea/utils/commandUtils.ts#L100)

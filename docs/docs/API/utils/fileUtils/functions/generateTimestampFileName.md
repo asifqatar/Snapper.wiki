@@ -1,5 +1,3 @@
-**Snapper Project** • **Docs**
-
 ***
 
 # Function: generateTimestampFileName()
@@ -31,4 +29,4 @@ The file extension.
 
 ## Defined in
 
-[utils/fileUtils.ts:93](https://github.com/asifqatar/Snapper/blob/c55f03937dabd84a6d52df96347c4326fcb01109/utils/fileUtils.ts#L93)
+[utils/fileUtils.ts:93](https://github.com/asifqatar/Snapper/blob/1e8abb89c594bb0a46e5b1a95ff11dbd1aeb25ea/utils/fileUtils.ts#L93)

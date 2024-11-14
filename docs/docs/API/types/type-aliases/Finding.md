@@ -1,5 +1,3 @@
-**Snapper Project** • **Docs**
-
 ***
 
 # Type Alias: Finding
@@ -58,4 +56,4 @@ The type of the finding.
 
 ## Defined in
 
-[types/index.d.ts:16](https://github.com/asifqatar/Snapper/blob/c55f03937dabd84a6d52df96347c4326fcb01109/types/index.d.ts#L16)
+[types/index.d.ts:16](https://github.com/asifqatar/Snapper/blob/1e8abb89c594bb0a46e5b1a95ff11dbd1aeb25ea/types/index.d.ts#L16)

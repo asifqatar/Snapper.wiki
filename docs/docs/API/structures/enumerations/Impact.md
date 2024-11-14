@@ -1,5 +1,3 @@
-**Snapper Project** • **Docs**
-
 ***
 
 # Enumeration: Impact
@@ -19,7 +17,7 @@ its users.
 
 #### Defined in
 
-[structures/index.ts:30](https://github.com/asifqatar/Snapper/blob/c55f03937dabd84a6d52df96347c4326fcb01109/structures/index.ts#L30)
+[structures/index.ts:30](https://github.com/asifqatar/Snapper/blob/1e8abb89c594bb0a46e5b1a95ff11dbd1aeb25ea/structures/index.ts#L30)
 
 ***
 
@@ -29,7 +27,7 @@ its users.
 
 #### Defined in
 
-[structures/index.ts:29](https://github.com/asifqatar/Snapper/blob/c55f03937dabd84a6d52df96347c4326fcb01109/structures/index.ts#L29)
+[structures/index.ts:29](https://github.com/asifqatar/Snapper/blob/1e8abb89c594bb0a46e5b1a95ff11dbd1aeb25ea/structures/index.ts#L29)
 
 ***
 
@@ -39,7 +37,7 @@ its users.
 
 #### Defined in
 
-[structures/index.ts:26](https://github.com/asifqatar/Snapper/blob/c55f03937dabd84a6d52df96347c4326fcb01109/structures/index.ts#L26)
+[structures/index.ts:26](https://github.com/asifqatar/Snapper/blob/1e8abb89c594bb0a46e5b1a95ff11dbd1aeb25ea/structures/index.ts#L26)
 
 ***
 
@@ -49,7 +47,7 @@ its users.
 
 #### Defined in
 
-[structures/index.ts:27](https://github.com/asifqatar/Snapper/blob/c55f03937dabd84a6d52df96347c4326fcb01109/structures/index.ts#L27)
+[structures/index.ts:27](https://github.com/asifqatar/Snapper/blob/1e8abb89c594bb0a46e5b1a95ff11dbd1aeb25ea/structures/index.ts#L27)
 
 ***
 
@@ -59,4 +57,4 @@ its users.
 
 #### Defined in
 
-[structures/index.ts:28](https://github.com/asifqatar/Snapper/blob/c55f03937dabd84a6d52df96347c4326fcb01109/structures/index.ts#L28)
+[structures/index.ts:28](https://github.com/asifqatar/Snapper/blob/1e8abb89c594bb0a46e5b1a95ff11dbd1aeb25ea/structures/index.ts#L28)
