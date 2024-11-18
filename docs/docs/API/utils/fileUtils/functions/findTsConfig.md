@@ -24,4 +24,4 @@ The path to the project directory.
 
 ## Defined in
 
-[utils/fileUtils.ts:34](https://github.com/asifqatar/Snapper/blob/1e8abb89c594bb0a46e5b1a95ff11dbd1aeb25ea/utils/fileUtils.ts#L34)
+[utils/fileUtils.ts:34](https://github.com/asifqatar/Snapper/blob/6d671181ef7bfda1a42d071b252f0017533828d1/utils/fileUtils.ts#L34)

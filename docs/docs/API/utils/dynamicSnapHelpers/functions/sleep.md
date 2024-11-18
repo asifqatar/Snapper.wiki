@@ -22,4 +22,4 @@ The number of milliseconds to sleep.
 
 ## Defined in
 
-[utils/dynamicSnapHelpers.ts:18](https://github.com/asifqatar/Snapper/blob/1e8abb89c594bb0a46e5b1a95ff11dbd1aeb25ea/utils/dynamicSnapHelpers.ts#L18)
+[utils/dynamicSnapHelpers.ts:18](https://github.com/asifqatar/Snapper/blob/6d671181ef7bfda1a42d071b252f0017533828d1/utils/dynamicSnapHelpers.ts#L18)
