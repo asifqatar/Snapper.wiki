@@ -35,4 +35,4 @@ Callback function to handle the command output.
 
 ## Defined in
 
-[utils/commandUtils.ts:61](https://github.com/asifqatar/Snapper/blob/6d671181ef7bfda1a42d071b252f0017533828d1/utils/commandUtils.ts#L61)
+[utils/commandUtils.ts:61](https://github.com/asifqatar/Snapper/blob/60d09589e593932ae960bb1b34293c3f57cb575b/utils/commandUtils.ts#L61)

@@ -17,7 +17,7 @@ represents a real issue.
 
 #### Defined in
 
-[structures/index.ts:44](https://github.com/asifqatar/Snapper/blob/6d671181ef7bfda1a42d071b252f0017533828d1/structures/index.ts#L44)
+[structures/index.ts:44](https://github.com/asifqatar/Snapper/blob/60d09589e593932ae960bb1b34293c3f57cb575b/structures/index.ts#L44)
 
 ***
 
@@ -27,7 +27,7 @@ represents a real issue.
 
 #### Defined in
 
-[structures/index.ts:42](https://github.com/asifqatar/Snapper/blob/6d671181ef7bfda1a42d071b252f0017533828d1/structures/index.ts#L42)
+[structures/index.ts:42](https://github.com/asifqatar/Snapper/blob/60d09589e593932ae960bb1b34293c3f57cb575b/structures/index.ts#L42)
 
 ***
 
@@ -37,4 +37,4 @@ represents a real issue.
 
 #### Defined in
 
-[structures/index.ts:43](https://github.com/asifqatar/Snapper/blob/6d671181ef7bfda1a42d071b252f0017533828d1/structures/index.ts#L43)
+[structures/index.ts:43](https://github.com/asifqatar/Snapper/blob/60d09589e593932ae960bb1b34293c3f57cb575b/structures/index.ts#L43)

@@ -17,7 +17,7 @@ source code.
 
 #### Defined in
 
-[structures/index.ts:14](https://github.com/asifqatar/Snapper/blob/6d671181ef7bfda1a42d071b252f0017533828d1/structures/index.ts#L14)
+[structures/index.ts:14](https://github.com/asifqatar/Snapper/blob/60d09589e593932ae960bb1b34293c3f57cb575b/structures/index.ts#L14)
 
 ***
 
@@ -27,7 +27,7 @@ source code.
 
 #### Defined in
 
-[structures/index.ts:13](https://github.com/asifqatar/Snapper/blob/6d671181ef7bfda1a42d071b252f0017533828d1/structures/index.ts#L13)
+[structures/index.ts:13](https://github.com/asifqatar/Snapper/blob/60d09589e593932ae960bb1b34293c3f57cb575b/structures/index.ts#L13)
 
 ***
 
@@ -37,7 +37,7 @@ source code.
 
 #### Defined in
 
-[structures/index.ts:10](https://github.com/asifqatar/Snapper/blob/6d671181ef7bfda1a42d071b252f0017533828d1/structures/index.ts#L10)
+[structures/index.ts:10](https://github.com/asifqatar/Snapper/blob/60d09589e593932ae960bb1b34293c3f57cb575b/structures/index.ts#L10)
 
 ***
 
@@ -47,7 +47,7 @@ source code.
 
 #### Defined in
 
-[structures/index.ts:11](https://github.com/asifqatar/Snapper/blob/6d671181ef7bfda1a42d071b252f0017533828d1/structures/index.ts#L11)
+[structures/index.ts:11](https://github.com/asifqatar/Snapper/blob/60d09589e593932ae960bb1b34293c3f57cb575b/structures/index.ts#L11)
 
 ***
 
@@ -57,4 +57,4 @@ source code.
 
 #### Defined in
 
-[structures/index.ts:12](https://github.com/asifqatar/Snapper/blob/6d671181ef7bfda1a42d071b252f0017533828d1/structures/index.ts#L12)
+[structures/index.ts:12](https://github.com/asifqatar/Snapper/blob/60d09589e593932ae960bb1b34293c3f57cb575b/structures/index.ts#L12)

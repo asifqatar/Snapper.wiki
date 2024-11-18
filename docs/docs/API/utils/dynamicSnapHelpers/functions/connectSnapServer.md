@@ -24,4 +24,4 @@ An object containing the Snap server functions.
 
 ## Defined in
 
-[utils/dynamicSnapHelpers.ts:134](https://github.com/asifqatar/Snapper/blob/6d671181ef7bfda1a42d071b252f0017533828d1/utils/dynamicSnapHelpers.ts#L134)
+[utils/dynamicSnapHelpers.ts:134](https://github.com/asifqatar/Snapper/blob/60d09589e593932ae960bb1b34293c3f57cb575b/utils/dynamicSnapHelpers.ts#L134)
