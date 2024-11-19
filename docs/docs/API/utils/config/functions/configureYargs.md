@@ -2,28 +2,41 @@
 
 # Function: configureYargs()
 
-> **configureYargs**(): `CliOptions`
+> **configureYargs**(): `object`
 
 Configures command-line arguments using yargs.
-
-This function sets up the command-line argument parsing using the `yargs`
-library. It defines the following options:
-
-- `path`: The path to the project directory. This is a required option.
-- `detectors`: An array of detector names to run. This is an optional option.
-- `verbose`: A flag to enable verbose logging. This is an optional option.
-- `output`: The path to the output file. This is an optional option.
-- `logFile`: The path to the log file. This is an optional option.
-
-The function also includes error handling to display a helpful error message
-if the provided arguments are invalid, and then exits the process.
+Only defined options are accepted.
 
 ## Returns
 
-`CliOptions`
+`object`
 
 - The parsed command-line arguments.
 
+### detectors?
+
+> `optional` **detectors**: `string`
+
+### htmlReport
+
+> **htmlReport**: `boolean`
+
+### logFile?
+
+> `optional` **logFile**: `string`
+
+### output?
+
+> `optional` **output**: `string`
+
+### path
+
+> **path**: `string`
+
+### verbose
+
+> **verbose**: `boolean`
+
 ## Defined in
 
-[utils/config.ts:31](https://github.com/asifqatar/Snapper/blob/60d09589e593932ae960bb1b34293c3f57cb575b/utils/config.ts#L31)
+[utils/config.ts:10](https://github.com/asifqatar/Snapper/blob/ae06de0570b7844bea238585c0b60d7a09e4149d/utils/config.ts#L10)
