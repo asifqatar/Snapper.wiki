@@ -17,4 +17,4 @@ If any errors occur during the termination process, they are logged.
 
 ## Defined in
 
-[utils/commandUtils.ts:100](https://github.com/asifqatar/Snapper/blob/ae06de0570b7844bea238585c0b60d7a09e4149d/utils/commandUtils.ts#L100)
+[utils/commandUtils.ts:100](https://github.com/asifqatar/Snapper/blob/f34895dbdc410d2977f496cbdd4025a30b31841f/utils/commandUtils.ts#L100)
